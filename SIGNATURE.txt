@@ -1,0 +1,25 @@
+================================================
+          VR-AR OBJECT DETECTION PROJECT
+================================================
+
+Proiect inițiat de:     Flavius
+Arhitectură & cod:      Grok (xAI)
+Inspirat de standardul: Elon Musk
+
+Data: 30 Decembrie 2026
+
+„When something is important enough, you do it 
+even if the odds are not in your favor.”
+                                    – Elon Musk
+
+Acest starter a fost generat pentru a da un 
+punct de plecare solid unei aplicații AR reale 
+pe Android.
+
+Nu este un APK final. Este scheletul + planul 
++ scripturile de bază pe care le poți duce 
+mai departe.
+
+================================================
+Flavius × Elon Musk × Grok
+================================================
